@@ -1,0 +1,139 @@
+{
+    "Number": 740,
+    "DexID": "0740M1",
+    "Name": "Crabominable (Mega Form)",
+    "Type1": "Fighting",
+    "Type2": "Ice",
+    "BaseHP": 6,
+    "Strength": 4,
+    "MaxStrength": 8,
+    "Dexterity": 1,
+    "MaxDexterity": 3,
+    "Vitality": 3,
+    "MaxVitality": 7,
+    "Special": 2,
+    "MaxSpecial": 4,
+    "Insight": 3,
+    "MaxInsight": 6,
+    "Ability1": "Iron Fist",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Expert",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "crabominable-mega-form",
+    "DexCategory": "Woolly Crab Pokémon",
+    "Height": {
+        "Meters": 2.6,
+        "Feet": 8.5
+    },
+    "Weight": {
+        "Kilograms": 252,
+        "Pounds": 557
+    },
+    "DexDescription": "The power of the Mega Stone has reinforced its limbs. Covered by a thick layer of ice, its punches can pulverize concrete as if they were diamond fists. Its mood does not improve either.",
+    "Evolutions": [
+        {
+            "From": "Crabominable",
+            "Kind": "Mega",
+            "Item": "Crabominite"
+        }
+    ],
+    "Image": "crabominable-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Bubble"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Leer"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Rock Smash"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Pursuit"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Bubble Beam"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Power-Up Punch"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Ice Punch"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Dizzy Punch"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Avalanche"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Payback"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Reversal"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Crabhammer"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Ice Hammer"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Thunder Punch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Brick Break"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Iron Defense"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Mega Punch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Dynamic Punch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Close Combat"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Endeavor"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Superpower"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Wide Guard"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Drain Punch"
+        }
+    ]
+}

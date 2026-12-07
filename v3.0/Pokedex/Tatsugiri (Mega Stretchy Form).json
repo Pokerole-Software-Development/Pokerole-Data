@@ -1,0 +1,115 @@
+{
+    "Number": 978,
+    "DexID": "0978M3",
+    "Name": "Tatsugiri (Mega Stretchy Form)",
+    "Type1": "Dragon",
+    "Type2": "Water",
+    "BaseHP": 6,
+    "Strength": 2,
+    "MaxStrength": 4,
+    "Dexterity": 2,
+    "MaxDexterity": 5,
+    "Vitality": 2,
+    "MaxVitality": 5,
+    "Special": 3,
+    "MaxSpecial": 7,
+    "Insight": 3,
+    "MaxInsight": 7,
+    "Ability1": "Premium Grade",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "tatsugiri-mega-stretchy-form",
+    "DexCategory": "Mimicry Pokémon",
+    "Height": {
+        "Meters": 0.3,
+        "Feet": 1
+    },
+    "Weight": {
+        "Kilograms": 8,
+        "Pounds": 17
+    },
+    "DexDescription": "The power of the Mega Stone awakens its full commanding power. It can create a plate to ride out of water, and shoot its eggs as projectiles that explode on contact. A most delicious but ferocious opponent.",
+    "Evolutions": [
+        {
+            "From": "Tatsugiri (Stretchy Form)",
+            "Kind": "Mega",
+            "Item": "Tatsugirinite"
+        }
+    ],
+    "Image": "tatsugiri-mega-stretchy-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Water Gun"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Splash"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Harden"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Helping Hand"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Water Pulse"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Soak"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Taunt"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Memento"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Rapid Spin"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Rain Dance"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Muddy Water"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Nasty Plot"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Mirror Coat"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Dragon Pulse"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Surf"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Dragon Cheer"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Draco Meteor"
+        }
+    ]
+}

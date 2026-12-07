@@ -1,0 +1,135 @@
+{
+    "Number": 970,
+    "DexID": "0970M1",
+    "Name": "Glimmora (Mega Form)",
+    "Type1": "Rock",
+    "Type2": "Poison",
+    "BaseHP": 5,
+    "Strength": 2,
+    "MaxStrength": 5,
+    "Dexterity": 3,
+    "MaxDexterity": 6,
+    "Vitality": 3,
+    "MaxVitality": 6,
+    "Special": 4,
+    "MaxSpecial": 8,
+    "Insight": 3,
+    "MaxInsight": 6,
+    "Ability1": "Adaptability",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "glimmora-mega-form",
+    "DexCategory": "Ore Pokémon",
+    "Height": {
+        "Meters": 1.5,
+        "Feet": 4.9
+    },
+    "Weight": {
+        "Kilograms": 45,
+        "Pounds": 99
+    },
+    "DexDescription": "Mega Evolution made it blossom. Its beautiful petals rotate around it as glimmering shields, and every time they’re hit, some very noxious spores get released until the air becomes unbreathable.",
+    "Evolutions": [
+        {
+            "From": "Glimmora",
+            "Kind": "Mega",
+            "Item": "Glimmoranite"
+        }
+    ],
+    "Image": "glimmora-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Rock Throw"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Harden"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Smack Down"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Acid Spray"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Ancient Power"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Rock Polish"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Stealth Rock"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Venoshock"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Mortal Spin"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Spiky Shield"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Sandstorm"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Dazzling Gleam"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Rock Slide"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Power Gem"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Light Screen"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Reflect"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Acid Armor"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Sludge Wave"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Self Destruct"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Flash Cannon"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Solar Beam"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Hyper Beam"
+        }
+    ]
+}

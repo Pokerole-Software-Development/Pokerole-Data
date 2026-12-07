@@ -1,0 +1,147 @@
+{
+    "Number": 658,
+    "DexID": "0658M1",
+    "Name": "Greninja (Mega Form)",
+    "Type1": "Water",
+    "Type2": "Dark",
+    "BaseHP": 6,
+    "Strength": 3,
+    "MaxStrength": 7,
+    "Dexterity": 3,
+    "MaxDexterity": 7,
+    "Vitality": 2,
+    "MaxVitality": 5,
+    "Special": 3,
+    "MaxSpecial": 7,
+    "Insight": 2,
+    "MaxInsight": 5,
+    "Ability1": "Protean",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "greninja-mega-form",
+    "DexCategory": "Ninja Pokémon",
+    "Height": {
+        "Meters": 1.5,
+        "Feet": 5
+    },
+    "Weight": {
+        "Kilograms": 40,
+        "Pounds": 88
+    },
+    "DexDescription": "This Pokémon is incredibly stealthy thanks to Mega Evolution. It can move on any surface and walk over the ceiling making no noise whatsoever. If you were its prey, you would never even know it.",
+    "Evolutions": [
+        {
+            "From": "Greninja",
+            "Kind": "Mega",
+            "Item": "Greninjite"
+        }
+    ],
+    "Image": "greninja-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Pound"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Growl"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Bubble"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Quick Attack"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Lick"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Water Pulse"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Smokescreen"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Haze"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Feint Attack"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Smack Down"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Shadow Sneak"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Spikes"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Extrasensory"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Role Play"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Snatch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Mat Block"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Water Shuriken"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Substitute"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Double Team"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Hydro Pump"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Night Slash"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Gunk Shot"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Ice Punch"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Mind Reader"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Hydro Cannon"
+        }
+    ]
+}
