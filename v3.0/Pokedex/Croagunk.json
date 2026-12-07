@@ -30,8 +30,8 @@
         "Feet": 2.3
     },
     "Weight": {
-        "Kilograms": 23.0,
-        "Pounds": 50.0
+        "Kilograms": 23,
+        "Pounds": 50
     },
     "DexDescription": "It is commonly found in marshes. It inflates the sacks on its cheeks and makes croaking sounds. The fluid squeezed from its fingers is poisonous, but it is a common ingredient for medicinal ointments.",
     "Evolutions": [
@@ -49,7 +49,7 @@
         },
         {
             "Learned": "Starter",
-            "Name": "Mud Slap"
+            "Name": "Mud-Slap"
         },
         {
             "Learned": "Rookie",
@@ -116,7 +116,7 @@
             "Name": "Close Combat"
         },
         {
-            "Learned": "Ace",
+            "Learned": "Expert",
             "Name": "Belch"
         },
         {

@@ -1,0 +1,143 @@
+{
+    "Number": 445,
+    "DexID": "0445M2",
+    "Name": "Garchomp (Mega Z Form)",
+    "Type1": "Dragon",
+    "Type2": "",
+    "BaseHP": 7,
+    "Strength": 4,
+    "MaxStrength": 8,
+    "Dexterity": 4,
+    "MaxDexterity": 8,
+    "Vitality": 2,
+    "MaxVitality": 5,
+    "Special": 3,
+    "MaxSpecial": 7,
+    "Insight": 2,
+    "MaxInsight": 5,
+    "Ability1": "Levitate",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "garchomp-mega-z-form",
+    "DexCategory": "Mach Pokémon",
+    "Height": {
+        "Meters": 1.9,
+        "Feet": 6.3
+    },
+    "Weight": {
+        "Kilograms": 142,
+        "Pounds": 313
+    },
+    "DexDescription": "Garchomp reacts to a different Mega Stone by shedding all weakness and mercy in its heart. It flies through the sky at high speeds, cutting enemies to shreds with its sinister wing claws.",
+    "Evolutions": [
+        {
+            "From": "Garchomp",
+            "Kind": "Mega",
+            "Item": "Garchompite Z"
+        }
+    ],
+    "Image": "garchomp-mega-z-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Tackle"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Sand Attack"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Dragon Rage"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Sand Tomb"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Bulldoze"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Dragon Breath"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Bite"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Take Down"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Dragon Claw"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Dig"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Fire Fang"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Crunch"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Sandstorm"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Slash"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Dual Chop"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Earth Power"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Scorching Sands"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Dragon Rush"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Outrage"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Earthquake"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Aqua Tail"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Poison Jab"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Draco Meteor"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Swords Dance"
+        }
+    ]
+}

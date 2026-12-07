@@ -1,0 +1,119 @@
+{
+    "Number": 485,
+    "DexID": "0485M1",
+    "Name": "Heatran (Mega Form)",
+    "Type1": "Fire",
+    "Type2": "Steel",
+    "BaseHP": 5,
+    "Strength": 7,
+    "MaxStrength": 7,
+    "Dexterity": 4,
+    "MaxDexterity": 4,
+    "Vitality": 6,
+    "MaxVitality": 6,
+    "Special": 9,
+    "MaxSpecial": 9,
+    "Insight": 7,
+    "MaxInsight": 7,
+    "Ability1": "Water Compaction",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Master",
+    "GenderType": "",
+    "Legendary": true,
+    "GoodStarter": false,
+    "_id": "heatran-mega-form",
+    "DexCategory": "Pokédex has no data.",
+    "Height": {
+        "Meters": 1.7,
+        "Feet": 5.6
+    },
+    "Weight": {
+        "Kilograms": 430,
+        "Pounds": 948
+    },
+    "DexDescription": "Whenever a volcano erupts in the Pokémon world, people report a strange light, similar to that of Mega Evolution, a few seconds before the lava spews violently.",
+    "Evolutions": [
+        {
+            "From": "Heatran",
+            "Kind": "Mega",
+            "Item": "Heatranite"
+        }
+    ],
+    "Image": "heatran-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Ace",
+            "Name": "Fire Spin"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Leer"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Metal Claw"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Ancient Power"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Fire Fang"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Scary Face"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Iron Head"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Crunch"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Lava Plume"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Metal Sound"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Earth Power"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Heat Wave"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Stone Edge"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Magma Storm"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Sunny Day"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Iron Defense"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Dragon Pulse"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Stomping Tantrum"
+        }
+    ]
+}

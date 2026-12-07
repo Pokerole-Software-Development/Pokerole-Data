@@ -1,0 +1,139 @@
+{
+    "Number": 604,
+    "DexID": "0604M1",
+    "Name": "Eelektross (Mega Form)",
+    "Type1": "Electric",
+    "Type2": "",
+    "BaseHP": 6,
+    "Strength": 4,
+    "MaxStrength": 8,
+    "Dexterity": 2,
+    "MaxDexterity": 5,
+    "Vitality": 2,
+    "MaxVitality": 5,
+    "Special": 3,
+    "MaxSpecial": 7,
+    "Insight": 2,
+    "MaxInsight": 5,
+    "Ability1": "Eelevate",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "eelektross-mega-form",
+    "DexCategory": "EleFish Pokémon",
+    "Height": {
+        "Meters": 2.1,
+        "Feet": 6.9
+    },
+    "Weight": {
+        "Kilograms": 80,
+        "Pounds": 177
+    },
+    "DexDescription": "An acidic mucus covers its body to protect itself from its own discharges. Mega Evolution has made it even more aggressive. Don't be fooled; the fake Eelektrik on its sides can attack enemies too.",
+    "Evolutions": [
+        {
+            "From": "Eelektross",
+            "Kind": "Mega",
+            "Item": "Eelektrossite"
+        }
+    ],
+    "Image": "eelektross-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Headbutt"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Thunder Wave"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Spark"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Charge Beam"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Crush Claw"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Ion Deluge"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Bind"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Acid"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Discharge"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Thunderbolt"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Acid Spray"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Coil"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Crunch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Gastro Acid"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Thunder Punch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Fire Punch"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Outrage"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Wild Charge"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Zap Cannon"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Thrash"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Super Fang"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Drain Punch"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Light Screen"
+        }
+    ]
+}
