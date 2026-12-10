@@ -1,0 +1,139 @@
+{
+    "Number": 26,
+    "DexID": "0026M1",
+    "Name": "Raichu (Mega X Form)",
+    "Type1": "Electric",
+    "Type2": "",
+    "BaseHP": 6,
+    "Strength": 3,
+    "MaxStrength": 7,
+    "Dexterity": 3,
+    "MaxDexterity": 6,
+    "Vitality": 3,
+    "MaxVitality": 6,
+    "Special": 2,
+    "MaxSpecial": 5,
+    "Insight": 3,
+    "MaxInsight": 6,
+    "Ability1": "Electric Surge",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "raichu-mega-x-form",
+    "DexCategory": "Mouse Pokémon",
+    "Height": {
+        "Meters": 0.7,
+        "Feet": 2.3
+    },
+    "Weight": {
+        "Kilograms": 21,
+        "Pounds": 46
+    },
+    "DexDescription": "With the power of the Mega Stone, it gained the ability to fly through the air. Its body is overcharged with 50 million volts of electricity, sparking from its ears and forked tail that yearn for release.",
+    "Evolutions": [
+        {
+            "From": "Raichu",
+            "Kind": "Mega",
+            "Item": "Raichunite X"
+        }
+    ],
+    "Image": "raichu-mega-x-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Thunder Shock"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Tail Whip"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Growl"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Play Nice"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Thunder Wave"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Quick Attack"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Double Team"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Fake Out"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Thunder Punch"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Spark"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Electric Terrain"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Light Screen"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Agility"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Thunderbolt"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Discharge"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Wild Charge"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Thunder"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Volt Tackle"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Rising Voltage"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Wish"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Grass Knot"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Surf"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Fly"
+        }
+    ]
+}

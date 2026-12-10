@@ -1,0 +1,139 @@
+{
+    "Number": 870,
+    "DexID": "0870M1",
+    "Name": "Falinks (Mega Form)",
+    "Type1": "Fighting",
+    "Type2": "",
+    "BaseHP": 6,
+    "Strength": 3,
+    "MaxStrength": 7,
+    "Dexterity": 3,
+    "MaxDexterity": 6,
+    "Vitality": 3,
+    "MaxVitality": 7,
+    "Special": 2,
+    "MaxSpecial": 5,
+    "Insight": 2,
+    "MaxInsight": 4,
+    "Ability1": "Defiant",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "N",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "falinks-mega-form",
+    "DexCategory": "Formation Pokémon",
+    "Height": {
+        "Meters": 3,
+        "Feet": 9.8
+    },
+    "Weight": {
+        "Kilograms": 62,
+        "Pounds": 136
+    },
+    "DexDescription": "Through the Mega Stone’s power, it has achieved the ultimate battle formation. All troopers move as one mind and body. If a trooper is rendered unconscious, another one will switch places mid-battle.",
+    "Evolutions": [
+        {
+            "From": "Falinks",
+            "Kind": "Mega",
+            "Item": "Falinksite"
+        }
+    ],
+    "Image": "falinks-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Tackle"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Protect"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Rock Smash"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Focus Energy"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Headbutt"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Bulk Up"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Helping Hand"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Assurance"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Endure"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Reversal"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "First Impression"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "No Retreat"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Beat Up"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Iron Head"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Iron Defense"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Poison Jab"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Smart Strike"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Close Combat"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Megahorn"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Counter"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Agility"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Swords Dance"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Substitute"
+        }
+    ]
+}

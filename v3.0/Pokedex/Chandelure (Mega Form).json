@@ -1,0 +1,143 @@
+{
+    "Number": 609,
+    "DexID": "0609M1",
+    "Name": "Chandelure (Mega Form)",
+    "Type1": "Ghost",
+    "Type2": "Fire",
+    "BaseHP": 6,
+    "Strength": 2,
+    "MaxStrength": 5,
+    "Dexterity": 2,
+    "MaxDexterity": 5,
+    "Vitality": 3,
+    "MaxVitality": 6,
+    "Special": 4,
+    "MaxSpecial": 9,
+    "Insight": 3,
+    "MaxInsight": 6,
+    "Ability1": "Infiltrator",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "chandelure-mega-form",
+    "DexCategory": "Luring Pokémon",
+    "Height": {
+        "Meters": 1,
+        "Feet": 3.3
+    },
+    "Weight": {
+        "Kilograms": 34,
+        "Pounds": 75
+    },
+    "DexDescription": "The power of the Mega Stone opened a portal to the afterlife in one of its eyes. Its flames burn with the hatred of tormented souls. Although the flames appear to burn brightly, they actually darken a room.",
+    "Evolutions": [
+        {
+            "From": "Chandelure",
+            "Kind": "Mega",
+            "Item": "Chandelurite"
+        }
+    ],
+    "Image": "chandelure-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Astonish"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Smog"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Ember"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Confuse Ray"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Mystical Fire"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Dark Pulse"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Minimize"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Flame Burst"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Hex"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Will-O-Wisp"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Fire Spin"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Night Shade"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Curse"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Shadow Ball"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Imprison"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Pain Split"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Energy Ball"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Poltergeist"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Inferno"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Memento"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Overheat"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Power Split"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Acid Armor"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Clear Smog"
+        }
+    ]
+}

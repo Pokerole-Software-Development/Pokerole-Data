@@ -1,0 +1,131 @@
+{
+    "Number": 530,
+    "DexID": "0530M1",
+    "Name": "Excadrill (Mega Form)",
+    "Type1": "Ground",
+    "Type2": "Steel",
+    "BaseHP": 7,
+    "Strength": 4,
+    "MaxStrength": 8,
+    "Dexterity": 3,
+    "MaxDexterity": 6,
+    "Vitality": 3,
+    "MaxVitality": 6,
+    "Special": 2,
+    "MaxSpecial": 4,
+    "Insight": 2,
+    "MaxInsight": 4,
+    "Ability1": "Piercing Drill",
+    "Ability2": "",
+    "HiddenAbility": "",
+    "EventAbilities": "",
+    "RecommendedRank": "Ace",
+    "GenderType": "",
+    "Legendary": false,
+    "GoodStarter": false,
+    "_id": "excadrill-mega-form",
+    "DexCategory": "Subterrene Pokémon",
+    "Height": {
+        "Meters": 0.7,
+        "Feet": 2.3
+    },
+    "Weight": {
+        "Kilograms": 40,
+        "Pounds": 89
+    },
+    "DexDescription": "Mega Evolution enhanced its already exceptional drilling capabilities. By rolling into shape, it becomes a giant spinning drill. With enough time, it could even pierce diamond. This Pokémon digs and does it well.",
+    "Evolutions": [
+        {
+            "From": "Excadrill",
+            "Kind": "Mega",
+            "Item": "Excadrite"
+        }
+    ],
+    "Image": "excadrill-mega-form.png",
+    "Moves": [
+        {
+            "Learned": "Starter",
+            "Name": "Mud-Slap"
+        },
+        {
+            "Learned": "Starter",
+            "Name": "Mud Sport"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Scratch"
+        },
+        {
+            "Learned": "Rookie",
+            "Name": "Rapid Spin"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Hone Claws"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Fury Swipes"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Metal Claw"
+        },
+        {
+            "Learned": "Standard",
+            "Name": "Sandstorm"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Crush Claw"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Rock Slide"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Dig"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Rototiller"
+        },
+        {
+            "Learned": "Advanced",
+            "Name": "Drill Run"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Swords Dance"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Earthquake"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Slash"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Horn Drill"
+        },
+        {
+            "Learned": "Expert",
+            "Name": "Fissure"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Iron Defense"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Iron Head"
+        },
+        {
+            "Learned": "Ace",
+            "Name": "Smart Strike"
+        }
+    ]
+}
