@@ -7,7 +7,7 @@
     "Accuracy1": "Insight",
     "Accuracy2": "Channel",
     "Target": "Foe",
-    "Effect": "Single Target. Sound Move. Roll 3 Chance Dice to Flinch the Target. If the user is not asleep, this Move fails.",
+    "Effect": "If the user is not asleep, this Move fails. Instead of making a roll to try to wake up, the user may choose to use Snore instead. Single Target. Sound Move. Roll 3 Chance Dice to Flinch the Target. Snore can be repeated up to 5 times per Round.",
     "Description": "While the Pokémon is asleep they start snoring so loud it startles the foe.",
     "_id": "snore",
     "Attributes": {
